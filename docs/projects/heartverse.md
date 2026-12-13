@@ -1,4 +1,4 @@
-# 心之宇宙｜创作流程与 AIGC 协作
+# 浩瀚心辰｜创作流程与 AIGC 协作
 
 [返回项目](https://github.com/Zhiyuan-Xiong/heartverse) · [查看版本对照](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/#making) · [体验互动礼物](https://heartverse-live.mystic-scout-0082.chatgpt.site/)
 

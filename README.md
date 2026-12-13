@@ -18,7 +18,7 @@
 
 | 项目 | 我的具体贡献 | 项目入口 |
 | --- | --- | --- |
-| **心之宇宙** | 概念与美术主导、分镜运镜、三维建模与渲染方向、角色表演与手势交互设计 | [项目仓库](https://github.com/Zhiyuan-Xiong/heartverse) · [创作流程](docs/projects/heartverse.md) · [体验](https://heartverse-live.mystic-scout-0082.chatgpt.site/) |
+| **浩瀚心辰** | 概念与美术主导、分镜运镜、三维建模与渲染方向、角色表演与手势交互设计 | [项目仓库](https://github.com/Zhiyuan-Xiong/heartverse) · [创作流程](docs/projects/heartverse.md) · [体验](https://heartverse-live.mystic-scout-0082.chatgpt.site/) |
 | **茶园物语** | 文化体验架构、玩法规则、视觉方向与迭代；AI 素材、Codex／Godot 原型和验收 | [项目仓库](https://github.com/Zhiyuan-Xiong/tea-garden-story-assets) · [AI 工作流](docs/projects/tea-garden-story.md) |
 | **《毒蘑菇》** | 前期概念、场景与分镜；AI 素材生成与整理、Godot 小游戏搭建和体验验证；参与 MV 调色与视觉统一 | [查看](https://github.com/Zhiyuan-Xiong/poisonous-mushrooms) |
 | **骨骸共生系统** | SPRING 品牌视觉与 Logo；Midjourney 图像探索、Tripo 3D 初始建模、ZBrush／Nomad 人工雕刻与首饰细化 | [查看](https://github.com/Zhiyuan-Xiong/spring-skeleton-collection) |
@@ -31,14 +31,14 @@
 
 ## 作品预览
 
-<p align="center"><a href="https://github.com/Zhiyuan-Xiong/heartverse"><img src="docs/media/heartverse-cover-1280.webp" alt="心之宇宙 HeartVerse，星球与环绕飞船" width="100%"></a></p>
+<p align="center"><a href="https://github.com/Zhiyuan-Xiong/heartverse"><img src="docs/media/heartverse-cover-1280.webp" alt="浩瀚心辰 HeartVerse，星球与环绕飞船" width="380"></a></p>
 
-**[心之宇宙 HeartVerse](https://github.com/Zhiyuan-Xiong/heartverse)**　我的爱如宇宙般浩瀚。观众送心，主播比心，让星球从指间展开，再亲手连出一组星座。
+**[浩瀚心辰 HeartVerse](https://github.com/Zhiyuan-Xiong/heartverse)**　我的爱如宇宙般浩瀚。观众送心，主播比心，让星球从指间展开，再亲手连出一组星座。
 
 **[体验互动礼物](https://heartverse-live.mystic-scout-0082.chatgpt.site/) · [分镜与模型](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/) · [创作流程](https://github.com/Zhiyuan-Xiong/heartverse/blob/main/工作流.md)**
 
 <details>
-<summary>心之宇宙 · 查看直播间交互过程</summary>
+<summary>浩瀚心辰 · 查看直播间交互过程</summary>
 
 <table><tr><td width="25%" align="center"><img width="100%" src="https://raw.githubusercontent.com/Zhiyuan-Xiong/heartverse/main/images/live9-heart.webp" alt="比心"><br>指尖凝聚</td><td width="25%" align="center"><img width="100%" src="https://raw.githubusercontent.com/Zhiyuan-Xiong/heartverse/main/images/live9-burst.webp" alt="星环展开"><br>星环爆发</td><td width="25%" align="center"><img width="100%" src="https://raw.githubusercontent.com/Zhiyuan-Xiong/heartverse/main/images/live9-both.webp" alt="连星"><br>连成星座</td><td width="25%" align="center"><img width="100%" src="https://raw.githubusercontent.com/Zhiyuan-Xiong/heartverse/main/images/live9-astronaut.webp" alt="挥手"><br>挥手回礼</td></tr></table>
 
@@ -110,7 +110,7 @@ flowchart TB
 
 | 项目任务 | 我的 AI 策略 | 我掌握的质量判断 |
 | --- | --- | --- |
-| **心之宇宙** | 我定义回礼节奏与相机路径，借助 AIGC 做参考研究、脚本和模型迭代 | 同帧对照、运动连续性、星座遮挡与手势反馈。[制作记录](docs/projects/heartverse.md) |
+| **浩瀚心辰** | 我定义回礼节奏与相机路径，借助 AIGC 做参考研究、脚本和模型迭代 | 同帧对照、运动连续性、星座遮挡与手势反馈。[制作记录](docs/projects/heartverse.md) |
 | **茶园物语：完整设计系统** | Figma 基准 → 完整指令 → 分批生成 → Codex／Godot → 精准短指令迭代 | 风格、锚点、规则、原生 UI 与真实操作；[完整工作流](docs/projects/tea-garden-story.md) |
 | **毒蘑菇：游戏资产与实现** | 权威参考约束 imagegen，多素材与 Codex／Godot 原型同步迭代 | 角色与风格一致性、透明素材、中文排字、玩法体验 |
 | **骨骸共生：品牌与首饰** | Midjourney 发散 → Tripo 3D 初始形体 → 人工雕刻 | 系列语言、体块、佩戴结构和细节 |
@@ -140,7 +140,7 @@ flowchart TB
 
 | 项目 | 类型 | 项目说明／仓库 | 完整案例 |
 | --- | --- | --- | --- |
-| 心之宇宙 | 动态礼物／Blender／WebAR | [十步工作流](docs/projects/heartverse.md) · [仓库](https://github.com/Zhiyuan-Xiong/heartverse) | [双语案例](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/) · [体验](https://heartverse-live.mystic-scout-0082.chatgpt.site/) |
+| 浩瀚心辰 | 动态礼物／Blender／WebAR | [十步工作流](docs/projects/heartverse.md) · [仓库](https://github.com/Zhiyuan-Xiong/heartverse) | [双语案例](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/) · [体验](https://heartverse-live.mystic-scout-0082.chatgpt.site/) |
 | 茶园物语 | AI 全流程协作／文化体验／游戏 UX | [公开工作流](docs/projects/tea-garden-story.md) · [项目仓库](https://github.com/Zhiyuan-Xiong/tea-garden-story-assets) | [案例与体验](https://xiongzhiyuan-portfolio.pages.dev/zh/work/tea-garden/) |
 | 病名异化实验场 | XR／交互体验 · 协作项目 | [仓库](https://github.com/Zhiyuan-Xiong/the-big-bang-stigma) | [案例](https://xiongzhiyuan-portfolio.pages.dev/zh/work/stigma/) |
 | 相亲营销嘉年华 | 交互叙事／三维空间 | [仓库](https://github.com/Zhiyuan-Xiong/dating-carnival) | [案例](https://xiongzhiyuan-portfolio.pages.dev/zh/work/dating-carnival/) |
@@ -156,7 +156,7 @@ flowchart TB
 ## 从这里开始
 
 - 查看作品与影片：[在线作品集](https://xiongzhiyuan-portfolio.pages.dev/)。
-- 实际体验：[心之宇宙直播礼物](https://heartverse-live.mystic-scout-0082.chatgpt.site/)、[毒蘑菇在线试玩](https://zhiyuan-xiong.github.io/poisonous-mushrooms/)、[游戏素材浏览](https://zhiyuan-xiong.github.io/poisonous-mushrooms/resources.html)。
+- 实际体验：[浩瀚心辰直播礼物](https://heartverse-live.mystic-scout-0082.chatgpt.site/)、[毒蘑菇在线试玩](https://zhiyuan-xiong.github.io/poisonous-mushrooms/)、[游戏素材浏览](https://zhiyuan-xiong.github.io/poisonous-mushrooms/resources.html)。
 - 阅读代码与工作流：从上方各项目入口进入。
 - 查看完整网站源码：本仓库的 `src/`、`public/` 与 `scripts/`。
 
