@@ -23,9 +23,15 @@
 | --- | --- | --- |
 | **AI 设计工作流** | 完整任务说明 → 精准短指令迭代 → 人工评审与交付 | 茶园物语、骨骸共生系统、毒蘑菇、Earthquake |
 | **视觉与品牌设计** | 从概念、视觉语言与 Logo，延展到首饰、三维场景和影像 | SPRING、机械文明计划 |
-| **创意交互** | 用游戏、实时视觉、参数化设计与声音映射，让作品可以体验 | 毒蘑菇、无垠的宇宙、蜕变 |
+| **创意交互** | 用游戏、实时视觉、参数化设计与声音映射，让作品可以体验 | 心之宇宙、毒蘑菇、无垠的宇宙、蜕变 |
 
 ## 代表作品
+
+<p align="center"><a href="https://github.com/Zhiyuan-Xiong/heartverse"><img src="https://raw.githubusercontent.com/Zhiyuan-Xiong/heartverse/main/images/heartverse-315.webp" alt="心之宇宙 HeartVerse，星球与环绕飞船" width="100%"></a></p>
+
+**[心之宇宙 HeartVerse](https://github.com/Zhiyuan-Xiong/heartverse)**　我的爱如宇宙般浩瀚。观众送心，主播比心，让星球从指间展开，再亲手连出一组星座。
+
+**[体验互动礼物](https://heartverse-live.mystic-scout-0082.chatgpt.site/) · [分镜与模型](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/) · [创作流程](https://github.com/Zhiyuan-Xiong/heartverse/blob/main/工作流.md)**
 
 <table>
 <tr><td width="50%"><a href="https://github.com/Zhiyuan-Xiong/poisonous-mushrooms"><img src="https://raw.githubusercontent.com/Zhiyuan-Xiong/xiongzhiyuan-portfolio/main/public/images/mushrooms-cover-1280.webp" alt="《毒蘑菇》" width="100%"></a><br><strong>《毒蘑菇》</strong><br>AI 素材 → Godot 游戏 → 在线体验</td><td width="50%"><a href="https://github.com/Zhiyuan-Xiong/spring-skeleton-collection"><img src="https://raw.githubusercontent.com/Zhiyuan-Xiong/xiongzhiyuan-portfolio/main/public/images/bone-cover-white-1280.webp" alt="骨骸共生系统" width="100%"></a><br><strong>骨骸共生系统</strong><br>AI 图像与建模 → 人工雕刻 → 品牌与首饰</td></tr>
@@ -73,6 +79,7 @@ flowchart TB
 
 | 我的能力 | 怎样让结果可控 | 项目例子 |
 | --- | --- | --- |
+| **从分镜到实时交互** | 我主导演出与运镜，AIGC 辅助脚本和模型细化，按同帧对比与连播结果定稿 | [心之宇宙的十步创作流程](https://github.com/Zhiyuan-Xiong/heartverse/blob/main/工作流.md) |
 | **把审美转成约束** | 明确参考、角色比例、色彩、形态、构图与可变区域 | 毒蘑菇：一致的角色、动画、UI 与游戏场景 |
 | **连接 AI 与专业制作** | AI 探索方向或初始形体，我用专业工具完成结构与细节 | 骨骸共生：Midjourney → Tripo 3D → ZBrush／Nomad |
 | **按任务设计策略** | 区分资产生成、多模态分析、产品 UX 和生成影像 | Earthquake、饭搭子、无垠的宇宙 |
@@ -105,6 +112,7 @@ flowchart TB
 
 | 项目 | 我的具体贡献 | 项目材料 | 在线案例 |
 | --- | --- | --- | --- |
+| **心之宇宙** | 概念与美术主导、分镜运镜、三维建模与渲染方向、角色表演与手势交互设计 | [项目仓库](https://github.com/Zhiyuan-Xiong/heartverse) | [体验](https://heartverse-live.mystic-scout-0082.chatgpt.site/) · [案例](https://xiongzhiyuan-portfolio.pages.dev/zh/work/heartverse/) |
 | **茶园物语** | 文化体验架构、玩法规则、视觉方向；AI 素材与 Codex／Godot 实现的逐轮控制和验收 | [项目仓库](https://github.com/Zhiyuan-Xiong/tea-garden-story-assets) | [打开](https://xiongzhiyuan-portfolio.pages.dev/zh/work/tea-garden/) |
 | **《毒蘑菇》** | 视觉概念与分镜；AI 素材、Godot 搭建和体验验证；参与 MV 视觉统一 | [查看](https://github.com/Zhiyuan-Xiong/poisonous-mushrooms) | [打开](https://xiongzhiyuan-portfolio.pages.dev/zh/work/poisonous-mushrooms/) |
 | **骨骸共生系统** | SPRING 品牌视觉与 Logo；Midjourney、Tripo 3D 与 ZBrush／Nomad 首饰制作 | [查看](https://github.com/Zhiyuan-Xiong/spring-skeleton-collection) | [打开](https://xiongzhiyuan-portfolio.pages.dev/zh/work/bone-series/) |
